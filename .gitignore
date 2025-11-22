@@ -1,0 +1,5 @@
+/build/
+/test/*.ll
+/test/*.o
+/test/*.out
+.vscode/
